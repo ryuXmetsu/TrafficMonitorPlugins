@@ -52,32 +52,32 @@ END
 
 IDD_OPTIONS_DIALOG DIALOGEX 0, 0, 163, 131
 STYLE DS_SETFONT | WS_MAXIMIZEBOX | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
-CAPTION "天气设置"
+CAPTION "Weather settings"
 FONT 9, "微软雅黑", 400, 0, 0x0
 BEGIN
-    DEFPUSHBUTTON   "确定",IDOK,52,110,50,14
-    PUSHBUTTON      "取消",IDCANCEL,106,110,50,14
-    LTEXT           "城市：",IDC_STATIC,7,9,25,8
+    DEFPUSHBUTTON   "OK",IDOK,52,110,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,106,110,50,14
+    LTEXT           "City:",IDC_STATIC,7,9,25,8
     EDITTEXT        IDC_CITY_EDIT,34,7,66,12,ES_AUTOHSCROLL | ES_READONLY
-    PUSHBUTTON      "选择城市(&S)...",IDC_SELECT_CITY_BUTTON,104,6,52,14
-    LTEXT           "天气显示:",IDC_STATIC,7,47,34,8
+    PUSHBUTTON      "Select city (&S)...",IDC_SELECT_CITY_BUTTON,104,6,52,14
+    LTEXT           "Weather display:",IDC_STATIC,7,47,34,8
     COMBOBOX        IDC_WEATHER_TYPE_COMBO,44,46,111,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
-    CONTROL         "在鼠标提示中显示天气",IDC_SHOW_TOOLTIPS_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,79,104,10
-    CONTROL         "使用天气图标",IDC_USE_WEATHER_ICON_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,91,113,10
-    PUSHBUTTON      "手动更新天气(&U)",IDC_UPDATE_WEATHER_BUTTON,7,61,70,14
+    CONTROL         "Show weather in tooltip",IDC_SHOW_TOOLTIPS_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,79,104,10
+    CONTROL         "Use weather icons",IDC_USE_WEATHER_ICON_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,91,113,10
+    PUSHBUTTON      "Update weather manually (&U)",IDC_UPDATE_WEATHER_BUTTON,7,61,70,14
     PUSHBUTTON      "Test",IDC_TEST_BUTTON,132,86,24,14
-    CONTROL         "自动定位",IDC_AUTO_LOCATE_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,22,53,10
+    CONTROL         "Auto position",IDC_AUTO_LOCATE_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,22,53,10
     LTEXT           "",IDC_AUTO_LOCATE_RESULT_STATIC,7,34,149,8
-    CONTROL         "<a>帮助</a>",IDC_HELP_SYSLINK,"SysLink",WS_TABSTOP,7,114,24,10
+    CONTROL         "<a>Help</a>",IDC_HELP_SYSLINK,"SysLink",WS_TABSTOP,7,114,24,10
 END
 
 IDD_SELECT_CITY_DIALOG DIALOGEX 0, 0, 161, 135
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "选择城市"
+CAPTION "Select city"
 FONT 9, "微软雅黑", 400, 0, 0x0
 BEGIN
-    DEFPUSHBUTTON   "确定",IDOK,49,114,50,14
-    PUSHBUTTON      "取消",IDCANCEL,104,114,50,14
+    DEFPUSHBUTTON   "OK",IDOK,49,114,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,104,114,50,14
     CONTROL         "",IDC_CITY_LIST,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | LVS_NOCOLUMNHEADER | WS_BORDER | WS_TABSTOP,7,22,147,88
     EDITTEXT        IDC_SEARCH_EDIT,7,7,147,12,ES_AUTOHSCROLL
 END
@@ -89,7 +89,7 @@ FONT 9, "微软雅黑", 400, 0, 0x0
 BEGIN
     CONTROL         "",IDC_LIST1,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,5,18,196,112
     COMBOBOX        IDC_CITY_COMBO,33,4,168,30,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
-    LTEXT           "城市：",IDC_STATIC,5,5,27,8
+    LTEXT           "City:",IDC_STATIC,5,5,27,8
 END
 
 
@@ -286,8 +286,8 @@ IDR_MENU1 MENU
 BEGIN
     POPUP "1"
     BEGIN
-        MENUITEM "选项(&O)...",                   40001
-        MENUITEM "更新天气(&U)",                    ID_UPDATE_WEATHER
+        MENUITEM "Options (&O)...",                   40001
+        MENUITEM "Update weather (&U)",                    ID_UPDATE_WEATHER
     END
 END
 
@@ -307,31 +307,31 @@ IDR_CITY_LIST           TEXT                    "res\\nmc_cities.txt"
 
 STRINGTABLE
 BEGIN
-    IDS_WEATHER             "天气"
-    IDS_PLUGIN_NAME         "天气插件"
-    IDS_PLUGIN_DESCRIPTION  "用于TrafficMonitor的天气插件。"
-    IDS_CITY                "城市"
-    IDS_CITY_CODE           "城市代码"
-    IDS_CLEAR_SEARCH_RESULT "清除搜索结果"
-    IDS_INPUT_KEY_WORD      "在此键入搜索"
-    IDS_TODAY_WEATHER       "今天"
-    IDS_TOMMORROW_WEATHER   "明天"
-    IDS_UPDATE_TIME         "更新时间"
-    IDS_THE_DAY_AFTER_TOMMORROW_WEATHER "后天"
+    IDS_WEATHER             "Weather"
+    IDS_PLUGIN_NAME         "Weather plugin"
+    IDS_PLUGIN_DESCRIPTION  "A weather plugin for TrafficMonitor."
+    IDS_CITY                "City"
+    IDS_CITY_CODE           "City code"
+    IDS_CLEAR_SEARCH_RESULT "Clear search results"
+    IDS_INPUT_KEY_WORD      "Type to search"
+    IDS_TODAY_WEATHER       "Today"
+    IDS_TOMMORROW_WEATHER   "Tomorrow"
+    IDS_UPDATE_TIME         "Update time"
+    IDS_THE_DAY_AFTER_TOMMORROW_WEATHER "Day after tomorrow"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_CURRENT_WEATHER     "实时天气"
-    IDS_CUR_POSITION        "当前位置"
-    IDS_LOCATION_FAILED     "自动定位失败！"
-    IDS_UPDATE_WEATHER      "更新天气"
-    IDS_YESTERDAY           "昨天"
+    IDS_CURRENT_WEATHER     "Current weather"
+    IDS_CUR_POSITION        "Current position"
+    IDS_LOCATION_FAILED     "Automatic positioning failed!"
+    IDS_UPDATE_WEATHER      "Update weather"
+    IDS_YESTERDAY           "Yesterday"
     IDS_DAYS_AGO            "<%1%> 天前"
     IDS_DAYS_LATER          "<%1%> 天后"
     IDS_DATE_FORMAT         "<%1%>月<%2%>日"
-    IDS_WEATHER_HISTORY     "历史和未来天气"
-    IDS_DATE                "日期"
+    IDS_WEATHER_HISTORY     "Past and future weather"
+    IDS_DATE                "Date"
     IDS_MONDAY              "一"
     IDS_TUESDAY             "二"
     IDS_WEDNESDAY           "三"

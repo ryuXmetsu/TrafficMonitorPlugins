@@ -1,40 +1,35 @@
-# TrafficMonitorPlugins
-这是用于[TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor)的插件。
+# TrafficMonitor Plugins
 
-## 插件下载
+Plugins for [TrafficMonitor](https://github.com/ryuXmetsu/TrafficMonitor).
 
-请点击以下链接转到插件下载页面：
+## Downloads
 
-[TrafficMonitor 插件下载](./download/plugin_download.md)
+Browse the [English plugin catalog](download/plugin_download_en.md) or the [Chinese catalog](download/plugin_download.md).
 
-## 插件使用说明
+## Installation
 
-根据TrafficMonitor的版本（x86为32位，x64为64位）选择对应版本的插件，下载后解压可得到dll文件，下载后将插件dll放到TrafficMonitor程序所在目录下的`plugins`目录下：
+Choose a plugin build matching your TrafficMonitor architecture. Extract the DLL into the `plugins` directory next to `TrafficMonitor.exe`, creating the directory if needed, then restart TrafficMonitor.
 
-![image-20221013203124953](images/image-20221013203124953.png)
+![Plugin files in the plugins directory](images/image-20221013203124953.png)
 
-重新启动TrafficMonitor后可以在“选项”——“常规设置”——“插件管理”中看到所有的插件：
+Open **Options → General Settings → Plugin Management** to view loaded plugins.
 
-![image-20221013203353499](images/image-20221013203353499.png)
+![Plugin Management](images/image-20221013203353499.png)
 
-要使插件项目显示到任务栏中，请在任务栏窗口上点击鼠标右键，选择“显示设置”。
+To show plugin items in the taskbar window, right-click it and select **Display Settings**.
 
-![image-20221013203527593](images/image-20221013203527593.png)
+![Open Display Settings](images/image-20221013203527593.png)
 
-![image-20221013203621714](images/image-20221013203621714.png)
+Select the items to display and click **OK**.
 
-此时，“显示设置”中会显示已加载的插件项目，勾选你希望显示在任务栏上的项目，点击确定即可。
+![Select display items](images/image-20221013203621714.png)
 
-关于更多插件使用的详细说明，请参考以下链接：
+## Development
 
-[插件功能 · zhongyang219/TrafficMonitor Wiki (github.com)](https://github.com/zhongyang219/TrafficMonitor/wiki/插件功能)
+See the [TrafficMonitor plugin interface](https://github.com/ryuXmetsu/TrafficMonitor/blob/master/include/PluginInterface.h) and the source projects in this repository.
 
-## 如何开发插件
+## Submitting a plugin
 
-关于如何开发TrafficMonitor，请参考以下链接：
+Open a pull request updating both catalog pages and `plugins_version.xml`. Include the plugin name, description, download link and latest version. Update the version entry when a plugin is updated.
 
-[插件开发指南 · zhongyang219/TrafficMonitor Wiki (github.com)](https://github.com/zhongyang219/TrafficMonitor/wiki/插件开发指南)
-
-## 插件的提交
-
-你可以向我发送电子邮件来提交你开发的插件，并附上插件简介和下载地址。也可以直接向此仓库提交pull request来更新插件下载页面：[plugin_download.md](download/plugin_download.md) 和 [plugin_download_en.md](download/plugin_download_en.md)，按照文档原来的格式添加插件介绍和下载链接。同时更新一下[plugins_version.xml](plugins_version.xml)文件，这个文件用于在TrafficMonitor的“插件管理”界面显示插件是否有更新，在`plugins_version.xml`中添加你插件的文件名和最新的版本号，当插件有更新时也要更新一下这个文件里的版本号。
+[简体中文](README_zh-cn.md)

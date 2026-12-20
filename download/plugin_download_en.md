@@ -2,11 +2,11 @@
 
 # TrafficMonitor Plugin Download
 
-It is welcome to develop your own plugin for TrafficMonitor. If you want to submit your plugin, please send email to zhongyang219@hotmail.com and attach the download URL. Please marked "TrafficMonitor Plugin" in the email.
+It is welcome to develop your own plugin for TrafficMonitor. To submit a plugin, open a pull request with its description and download URL.
 
 ## How to develop the plugin
 
-About how to develop the plugin for TrafficMonitor, please refer to [Plugin Development Guide](https://github.com/zhongyang219/TrafficMonitor/wiki/Plugin-Development-Guide).
+About how to develop the plugin for TrafficMonitor, please refer to [Plugin Development Guide](https://github.com/ryuXmetsu/TrafficMonitor/blob/master/include/PluginInterface.h).
 
 ## Plugin Usage Instructions
 
@@ -14,7 +14,7 @@ Please download the corresponding version (32 bit or 64 bit)  According to the v
 
 For the detail description of the plugin usage instruction, please refer to the following link:
 
-[插件功能 · zhongyang219/TrafficMonitor Wiki (github.com)](https://github.com/zhongyang219/TrafficMonitor/wiki/插件功能)
+[TrafficMonitor help](https://github.com/ryuXmetsu/TrafficMonitor/blob/master/Help_en-us.md)
 
 ## Plugin download
 
@@ -227,7 +227,7 @@ A plugin used to display the current system volume.
 
 ### MijiaPluginForTM
 
-这是一个 TrafficMonitor 插件，可以在 Windows 任务栏实时显示米家/酷控（cuco）智能插座的功率数值，并可选开启功率历史记录功能。
+Displays real-time power readings from Mijia/Cuco smart plugs in the Windows taskbar, with optional power history.
 
 ![](images/571876656-90fd0cb1-d807-4bc9-a64a-b7a10b8ae9c9.png)
 
@@ -257,7 +257,7 @@ A plugin for TrafficMonitor that displays the current public IP and regional inf
 
 ### Ping Plugin
 
-A plugin for [TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) that displays **real-time ping latency** to a configurable host directly in your Windows taskbar.
+A plugin for [TrafficMonitor](https://github.com/ryuXmetsu/TrafficMonitor) that displays **real-time ping latency** to a configurable host directly in your Windows taskbar.
 
 ![](images/ping-plugin-preview.jpg)
 
@@ -279,7 +279,7 @@ Per-process network speed with rich tooltip popup.
 
 ### TrafficMonitor AI Usage Limits
 
-Taskbar usage limits for Claude and Codex through [TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) on Windows. Release packages include `ClaudeUsagePlugin.dll` plus the bundled helper files. Inside TrafficMonitor, the plugin appears as `AI Usage Limits`.
+Taskbar usage limits for Claude and Codex through [TrafficMonitor](https://github.com/ryuXmetsu/TrafficMonitor) on Windows. Release packages include `ClaudeUsagePlugin.dll` plus the bundled helper files. Inside TrafficMonitor, the plugin appears as `AI Usage Limits`.
 
 ![](https://github.com/bemaru/trafficmonitor-ai-usage-plugin/raw/main/docs/images/trafficmonitor-taskbar-compact.png)
 
@@ -312,7 +312,7 @@ A TrafficMonitor plugin which is used to display the remaining battery time on t
 
 ### TMFetchPlugin A generic HTTP / JSON fetcher plugin
 
-A generic HTTP / JSON fetcher plugin for [TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor). Point it at any REST API, write a one-line **display template** mixing literal text with references, and the resolved value is rendered onto your TrafficMonitor taskbar / main window on a configurable schedule.`$.path.x`
+A generic HTTP / JSON fetcher plugin for [TrafficMonitor](https://github.com/ryuXmetsu/TrafficMonitor). Point it at any REST API, write a one-line **display template** mixing literal text with references, and the resolved value is rendered onto your TrafficMonitor taskbar / main window on a configurable schedule.`$.path.x`
 
 * Author: [bestK](https://github.com/bestK)
 * Homepage: [bestK/TMFetchPlugin: Generic HTTP/JSON fetcher plugin for TrafficMonitor show any REST API field on the taskbar via a free-form template](https://github.com/bestK/TMFetchPlugin)
