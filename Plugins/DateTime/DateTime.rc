@@ -55,17 +55,17 @@ STYLE DS_SETFONT | WS_MAXIMIZEBOX | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_THIC
 CAPTION "时期和日期设置"
 FONT 9, "微软雅黑", 400, 0, 0x0
 BEGIN
-    DEFPUSHBUTTON   "确定",IDOK,63,107,50,14
-    PUSHBUTTON      "取消",IDCANCEL,119,107,50,14
-    GROUPBOX        "时间格式",IDC_STATIC,7,7,162,45
+    DEFPUSHBUTTON   "OK",IDOK,63,107,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,119,107,50,14
+    GROUPBOX        "Time format",IDC_STATIC,7,7,162,45
     EDITTEXT        IDC_TIME_FORMAT_EDIT,16,22,119,12,ES_AUTOHSCROLL
-    LTEXT           "预览：",IDC_STATIC,16,38,21,8
+    LTEXT           "Preview:",IDC_STATIC,16,38,21,8
     LTEXT           "",IDC_TIME_PREVIEW_STATIC,41,38,117,8,SS_ENDELLIPSIS
-    GROUPBOX        "日期格式",IDC_STATIC,7,57,162,45
+    GROUPBOX        "Date format",IDC_STATIC,7,57,162,45
     EDITTEXT        IDC_DATE_FORMAT_EDIT,16,72,119,12,ES_AUTOHSCROLL
-    LTEXT           "预览：",IDC_STATIC,16,88,21,8
+    LTEXT           "Preview:",IDC_STATIC,16,88,21,8
     LTEXT           "",IDC_DATE_PREVIEW_STATIC,40,88,120,8,SS_ENDELLIPSIS
-    PUSHBUTTON      "帮助(&H)",IDC_HELP_BUTTON,7,107,50,14
+    PUSHBUTTON      "Help (&H)",IDC_HELP_BUTTON,7,107,50,14
 END
 
 IDD_MESSAGE_DIALOG DIALOGEX 0, 0, 183, 128
@@ -73,7 +73,7 @@ STYLE DS_SETFONT | WS_MAXIMIZEBOX | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_THIC
 CAPTION "Dialog"
 FONT 9, "微软雅黑", 400, 0, 0x86
 BEGIN
-    PUSHBUTTON      "关闭",IDCANCEL,128,109,50,14
+    PUSHBUTTON      "Close",IDCANCEL,128,109,50,14
     EDITTEXT        IDC_EDIT1,4,4,174,101,ES_MULTILINE | ES_AUTOVSCROLL | ES_READONLY | WS_VSCROLL
 END
 
@@ -190,11 +190,11 @@ IDI_ICON1               ICON                    "res\\date_time.ico"
 
 STRINGTABLE
 BEGIN
-    IDS_PLUGIN_NAME         "时间日期插件"
-    IDS_PLUGIN_DESCRIPTION  "用于TrafficMonitor的时间日期插件。"
-    IDS_TIME                "时间"
-    IDS_DATE                "日期"
-    IDS_CUSTOM_DRAW_ITEM    "自绘示例"
+    IDS_PLUGIN_NAME         "Date and time plugin"
+    IDS_PLUGIN_DESCRIPTION  "A date and time plugin for TrafficMonitor."
+    IDS_TIME                "Time"
+    IDS_DATE                "Date"
+    IDS_CUSTOM_DRAW_ITEM    "Owner-drawn example"
     IDS_MON                 "周一"
     IDS_TUE                 "周二"
     IDS_WED                 "周三"
@@ -246,7 +246,7 @@ BEGIN
     IDS_NOVEMBER            "十一月"
     IDS_DECEMBER            "十二月"
     IDS_FORMAT_HELP         "日期格式：\r\nd: 日，不带前面的0（1~31）\r\ndd: 日，带前面的0（01~31）\r\nddd: 短格式的星期（周一~周日）\r\ndddd: 长格式的星期（星期一~星期日）\r\nM: 数字表示的月份，不带前面的0（1~12）\r\nMM: 数字表示的月份，带前面的0（01~12）\r\nMMM: 短格式的月份（1月~12月）\r\nMMMM: 长格式的月份（一月~十二月）\r\nyy: 两位数的年份\r\nyyyy: 四位数的年份\r\n\r\n时间格式：\r\nh: 小时，12小时制，不带前面的0（1~12）\r\nhh: 小时，12小时制，带前面的0（01~12）\r\nH: 小时，24小时制，不带前面的0（0~23）\r\nHH: 小时，24小时制，带前面的0（00~23）\r\nm: 分钟，不带前面的0（0~59）\r\nmm: 分钟，带前面的0（00~59）\r\ns: 秒钟，不带前面的0（00~59）\r\nss: 秒钟，带前面的0（00~59）\r\nAP: 表示上午还是下午，只会是“AM”或“PM”\r\nap: 表示上午还是下午，只会是“am”或“pm”\r\n"
-    IDS_HELP                "帮助"
+    IDS_HELP                "Help"
 END
 
 #endif    // 中文(简体，中国) resources

@@ -52,41 +52,41 @@ END
 
 IDD_OPTIONS_DIALOG DIALOGEX 0, 0, 178, 90
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "股票设置"
+CAPTION "Stock settings"
 FONT 9, "微软雅黑", 400, 0, 0x86
 BEGIN
-    DEFPUSHBUTTON   "确定",IDOK,65,69,50,14
-    PUSHBUTTON      "取消",IDCANCEL,121,69,50,14
-    LTEXT           "代码：",IDC_CODE_LABEL,7,8,23,8
+    DEFPUSHBUTTON   "OK",IDOK,65,69,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,121,69,50,14
+    LTEXT           "Code:",IDC_CODE_LABEL,7,8,23,8
     EDITTEXT        IDC_CODE_EDIT,33,7,138,12,ES_AUTOHSCROLL
-    GROUPBOX        "股票类型",IDC_STATIC,7,23,164,42
-    CONTROL         "深证",IDC_RADIO_SZ,"Button",BS_AUTORADIOBUTTON | WS_GROUP | WS_TABSTOP,15,35,32,10
-    CONTROL         "港股",IDC_RADIO_HK,"Button",BS_AUTORADIOBUTTON | WS_TABSTOP,51,35,32,10
-    CONTROL         "北交所",IDC_RADIO_BJ,"Button",BS_AUTORADIOBUTTON | WS_TABSTOP,87,35,40,10
-    CONTROL         "上证",IDC_RADIO_SH,"Button",BS_AUTORADIOBUTTON | WS_TABSTOP,131,35,32,10
-    CONTROL         "美股",IDC_RADIO_GB,"Button",BS_AUTORADIOBUTTON | WS_TABSTOP,15,49,32,10
-    CONTROL         "其他（需要前缀）",IDC_RADIO_OTHER,"Button",BS_AUTORADIOBUTTON | WS_TABSTOP,51,49,96,10
+    GROUPBOX        "Stock type",IDC_STATIC,7,23,164,42
+    CONTROL         "Shenzhen",IDC_RADIO_SZ,"Button",BS_AUTORADIOBUTTON | WS_GROUP | WS_TABSTOP,15,35,32,10
+    CONTROL         "Hong Kong stocks",IDC_RADIO_HK,"Button",BS_AUTORADIOBUTTON | WS_TABSTOP,51,35,32,10
+    CONTROL         "Beijing Exchange",IDC_RADIO_BJ,"Button",BS_AUTORADIOBUTTON | WS_TABSTOP,87,35,40,10
+    CONTROL         "Shanghai",IDC_RADIO_SH,"Button",BS_AUTORADIOBUTTON | WS_TABSTOP,131,35,32,10
+    CONTROL         "US stocks",IDC_RADIO_GB,"Button",BS_AUTORADIOBUTTON | WS_TABSTOP,15,49,32,10
+    CONTROL         "Other (prefix required)",IDC_RADIO_OTHER,"Button",BS_AUTORADIOBUTTON | WS_TABSTOP,51,49,96,10
 END
 
 IDD_MANAGER_DIALOG DIALOGEX 0, 0, 214, 126
 STYLE DS_SETFONT | WS_MAXIMIZEBOX | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
-CAPTION "股票管理"
+CAPTION "Stock management"
 FONT 9, "微软雅黑", 400, 0, 0x0
 BEGIN
-    DEFPUSHBUTTON   "确定",IDOK,115,105,45,14
-    PUSHBUTTON      "取消",IDCANCEL,166,105,45,14
-    PUSHBUTTON      "添加",IDC_MGR_ADD_BTN,17,102,35,14
-    PUSHBUTTON      "删除",IDC_MGR_DEL_BTN,66,102,35,14
-    CONTROL         "全天更新",IDC_FULL_DAY_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,118,19,59,10
-    GROUPBOX        "配置",IDC_STATIC,112,7,98,48
-    CONTROL         "显示股票名称",IDC_SHOW_STOCK_NAME_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,118,31,59,10
-    CONTROL         "涨跌颜色标识",IDC_COLOR_WITH_PRICE_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,118,43,59,10
-    GROUPBOX        "股票清单",IDC_STATIC,7,7,103,112
+    DEFPUSHBUTTON   "OK",IDOK,115,105,45,14
+    PUSHBUTTON      "Cancel",IDCANCEL,166,105,45,14
+    PUSHBUTTON      "Add",IDC_MGR_ADD_BTN,17,102,35,14
+    PUSHBUTTON      "Delete",IDC_MGR_DEL_BTN,66,102,35,14
+    CONTROL         "Update all day",IDC_FULL_DAY_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,118,19,59,10
+    GROUPBOX        "Configure",IDC_STATIC,112,7,98,48
+    CONTROL         "Show stock name",IDC_SHOW_STOCK_NAME_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,118,31,59,10
+    CONTROL         "Price change colors",IDC_COLOR_WITH_PRICE_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,118,43,59,10
+    GROUPBOX        "Stock list",IDC_STATIC,7,7,103,112
     LISTBOX         IDC_MGR_LIST,9,18,99,81,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
-    LTEXT           "宽度",IDC_STATIC,118,67,17,8
+    LTEXT           "Width",IDC_STATIC,118,67,17,8
     EDITTEXT        IDC_KLINE_HEIGHT_EDIT,138,81,40,12,ES_AUTOHSCROLL | ES_NUMBER
-    LTEXT           "高度",IDC_STATIC,118,83,17,8
-    GROUPBOX        "走势图",IDC_STATIC,112,55,98,44
+    LTEXT           "Height",IDC_STATIC,118,83,17,8
+    GROUPBOX        "Price chart",IDC_STATIC,112,55,98,44
     EDITTEXT        IDC_KLINE_WIDTH_EDIT,138,66,40,12,ES_AUTOHSCROLL | ES_NUMBER
 END
 
@@ -215,8 +215,8 @@ IDR_MENU1 MENU
 BEGIN
     POPUP "1"
     BEGIN
-        MENUITEM "管理股票列表(&O)...",               ID_OPTIONS
-        MENUITEM "更新股票信息(&U)",                  ID_UPDATE
+        MENUITEM "Manage stock list (&O)...",               ID_OPTIONS
+        MENUITEM "Update stock information (&U)",                  ID_UPDATE
     END
 END
 
@@ -238,22 +238,22 @@ IDI_STOCK               ICON                    "res\\icon.ico"
 
 STRINGTABLE
 BEGIN
-    IDS_PLUGIN_NAME         "股票插件"
-    IDS_PLUGIN_DESCRIPTION  "用于TrafficMonitor的股票插件。"
-    IDS_PLUGIN_ITEM_NAME    "股票"
-    IDS_MENU_STOCK_MANAGE   "管理股票列表(&O)..."
-    IDS_MENU_UPDATE_STOCK   "更新股票信息(&U)"
-    IDS_ADD_STOCK           "添加股票"
-    IDS_EDIT_STOCK          "编辑股票"
-    IDS_CHANGE_STOCK_TIP    "更新股票列表后需要重新启动TrafficMonitor才能生效。"
-    IDS_STOCK_NUM_LIMIT_WARNING "股票数量已达到上限！"
+    IDS_PLUGIN_NAME         "Stock plugin"
+    IDS_PLUGIN_DESCRIPTION  "A stock plugin for TrafficMonitor."
+    IDS_PLUGIN_ITEM_NAME    "Stocks"
+    IDS_MENU_STOCK_MANAGE   "Manage stock list (&O)..."
+    IDS_MENU_UPDATE_STOCK   "Update stock information (&U)"
+    IDS_ADD_STOCK           "Add stock"
+    IDS_EDIT_STOCK          "Edit stocks"
+    IDS_CHANGE_STOCK_TIP    "Restart TrafficMonitor to apply changes to the stock list."
+    IDS_STOCK_NUM_LIMIT_WARNING "The maximum number of stocks has been reached!"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_UNSUPPORT_SHOW_KLINE_STOCK_TIP "暂不支持除A股外的K线走势！"
-    IDS_LOAD_FAIL           "加载失败"
-    IDS_LOADING             "加载中"
+    IDS_UNSUPPORT_SHOW_KLINE_STOCK_TIP "Candlestick charts are currently available only for A-shares."
+    IDS_LOAD_FAIL           "Loading failed"
+    IDS_LOADING             "Loading"
 END
 
 #endif    // 中文(简体，中国) resources

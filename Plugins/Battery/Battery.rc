@@ -52,17 +52,17 @@ END
 
 IDD_OPTIONS_DIALOG DIALOGEX 0, 0, 164, 86
 STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "电池设置"
+CAPTION "Battery settings"
 FONT 9, "微软雅黑", 400, 0, 0x0
 BEGIN
-    DEFPUSHBUTTON   "确定",IDOK,52,65,50,14
-    PUSHBUTTON      "取消",IDCANCEL,107,65,50,14
-    LTEXT           "电量显示样式:",IDC_STATIC,7,8,49,8
+    DEFPUSHBUTTON   "OK",IDOK,52,65,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,107,65,50,14
+    LTEXT           "Battery display style:",IDC_STATIC,7,8,49,8
     COMBOBOX        IDC_COMBO1,58,7,99,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
-    CONTROL         "在鼠标提示中显示电池信息",IDC_SHOW_TOOLTIPS_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,23,104,10
-    CONTROL         "显示百分号",IDC_SHOW_PERCENT_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,35,103,10
-    CONTROL         "显示充电动画",IDC_SHOW_CHARGING_ANIMATION_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,48,108,10
-    CONTROL         "<a>帮助</a>",IDC_HELP_SYSLINK,"SysLink",WS_TABSTOP,7,68,31,11
+    CONTROL         "Show battery information in the tooltip",IDC_SHOW_TOOLTIPS_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,23,104,10
+    CONTROL         "Show percent sign",IDC_SHOW_PERCENT_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,35,103,10
+    CONTROL         "Show charging animation",IDC_SHOW_CHARGING_ANIMATION_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,48,108,10
+    CONTROL         "<a>Help</a>",IDC_HELP_SYSLINK,"SysLink",WS_TABSTOP,7,68,31,11
 END
 
 
@@ -173,23 +173,23 @@ IDI_FILL_CRITICAL       ICON                    "res\\fill_critical.ico"
 
 STRINGTABLE
 BEGIN
-    IDS_PLUGIN_NAME         "电池电量插件"
-    IDS_PLUGIN_DESCRIPTION  "用于TrafficMonitor的电池电量插件。"
-    IDS_BATTERY             "电池电量"
-    IDS_BATTYER_TYPE_NUMBER "仅数字"
-    IDS_BATTYER_TYPE_ICON   "仅图标"
-    IDS_BATTYER_TYPE_NUMBER_IN_ICON "数字显示在图标内"
-    IDS_BATTYER_TYPE_NUMBER_BESIDE_ICON "数字显示在图标旁边"
-    IDS_CHARGING            "电源已接通"
-    IDS_BATTERY_LIFE_TIME   "电池可用"
+    IDS_PLUGIN_NAME         "Battery plugin"
+    IDS_PLUGIN_DESCRIPTION  "A battery level plugin for TrafficMonitor."
+    IDS_BATTERY             "Battery level"
+    IDS_BATTYER_TYPE_NUMBER "Number only"
+    IDS_BATTYER_TYPE_ICON   "Icon only"
+    IDS_BATTYER_TYPE_NUMBER_IN_ICON "Show number inside icon"
+    IDS_BATTYER_TYPE_NUMBER_BESIDE_ICON "Show number next to icon"
+    IDS_CHARGING            "Power connected"
+    IDS_BATTERY_LIFE_TIME   "Battery available"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_BATTERY_FULL_LIFE_TIME "充满时可用"
-    IDS_HOUR                "小时"
-    IDS_MINUTE              "分钟"
-    IDS_SECOND              "秒"
+    IDS_BATTERY_FULL_LIFE_TIME "Available when fully charged"
+    IDS_HOUR                "Hours"
+    IDS_MINUTE              "Minutes"
+    IDS_SECOND              "Seconds"
 END
 
 #endif    // 中文(简体，中国) resources
